@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-12-09 情报日报 - Intel Briefing</title>
+<script>try{var _t=localStorage.getItem('wb_starhub_theme_v1')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#faf9f7; --card:#fffdf9; --card-2:#f3efe6; --card-3:#ebe6db;
+  --ink:#1c1917; --muted:#5f594c; --faint:#6e685e;
+  --line:#ddd6c9; --line-strong:#b9b0a2;
+  --brand:#2f5d8a; --brand-strong:#24496e; --brand-line:#b9cde0; --brand-weak:#e7eef4;
+  --display:"Noto Serif SC","Georgia","Times New Roman","Songti SC","SimSun","STSong",serif;
+  --body:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"IBM Plex Mono","SF Mono","Fira Code","Consolas",monospace;
+  --radius:8px;
+  --shadow:0 1px 2px rgba(28,25,23,.05);
+  --shadow-lift:0 10px 26px rgba(0,0,0,.10),0 2px 4px rgba(0,0,0,.06);
+}
+[data-theme="dark"] {
+  --bg:#161412; --card:#1d1a17; --card-2:#262019; --card-3:#2f2820;
+  --ink:#ece7df; --muted:#a59d90; --faint:#a8a090;
+  --line:#37312a; --line-strong:#4a4339;
+  --brand:#8fb3d9; --brand-strong:#b0cbe6; --brand-line:#3d5a78; --brand-weak:#22303f;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+  --shadow-lift:0 10px 26px rgba(0,0,0,.5),0 2px 4px rgba(0,0,0,.4);
+}
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:112px; }
+body { font-family:var(--body); background:var(--bg); color:var(--ink); line-height:1.55; font-size:14px; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+::selection { background:var(--brand-weak); color:var(--ink); }
+button:focus-visible, a:focus-visible { outline:2px solid var(--brand); outline-offset:2px; border-radius:var(--radius); }
+
+header { position:sticky; top:0; z-index:40; background:rgba(250,249,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+[data-theme="dark"] header { background:rgba(22,20,18,.94); }
+.hd { max-width:860px; margin:0 auto; padding:9px 20px; display:flex; align-items:center; gap:12px; }
+.hd .logo { display:flex; align-items:center; gap:8px; flex:none; font-family:var(--display); font-weight:900; font-size:16px; }
+.hd .logo .sub { font-size:11px; color:var(--muted); font-weight:400; margin-left:2px; font-family:var(--body); }
+.hd .logo svg { color:var(--brand); }
+.hd .nav-links { display:flex; align-items:center; gap:2px; flex:1; }
+.hd .nav-links a { display:inline-flex; align-items:center; gap:5px; white-space:nowrap; padding:5px 12px; border-radius:999px; font-size:12.5px; font-weight:500; border:1px solid transparent; transition:all .15s; }
+.hd .nav-links a:hover { background:var(--card); border-color:var(--line); }
+.hd .nav-links a.active { background:var(--brand-weak); border-color:var(--brand-line); color:var(--brand-strong); font-weight:600; }
+.theme-btn { width:30px; height:30px; border-radius:999px; background:var(--card); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:none; transition:all .15s; }
+.theme-btn:hover { border-color:var(--brand-line); color:var(--brand-strong); }
+.theme-btn svg { width:14px; height:14px; }
+.icon-moon { display:none; }
+[data-theme="dark"] .icon-sun { display:none; }
+[data-theme="dark"] .icon-moon { display:block; }
+.progress { position:absolute; left:0; bottom:-1px; height:2px; background:var(--brand); width:0%; z-index:41; }
+
+.mast { max-width:860px; margin:0 auto; padding:26px 20px 0; text-align:center; }
+.mast-rule { display:flex; align-items:center; gap:14px; margin:0 0 6px; }
+.mast-rule::before,.mast-rule::after { content:""; flex:1; height:1px; background:var(--line-strong); }
+.mast-rule span { font-family:var(--mono); font-size:11px; letter-spacing:.14em; color:var(--muted); font-weight:500; white-space:nowrap; }
+.mast-title { font-family:var(--display); font-size:clamp(30px,6vw,44px); font-weight:900; letter-spacing:.05em; line-height:1.2; margin:4px 0 10px; }
+.mast-strip { display:flex; flex-wrap:wrap; gap:4px 22px; justify-content:center; align-items:baseline; margin-top:6px; padding:9px 14px; border-top:3px double var(--line-strong); border-bottom:1px solid var(--line-strong); }
+.ms-item { font-size:12px; color:var(--muted); }
+.ms-item b { font-weight:600; color:var(--faint); font-size:10.5px; letter-spacing:.08em; margin-right:6px; }
+.ms-item i { font-family:var(--mono); font-style:normal; color:var(--ink); font-size:11.5px; }
+
+.toc { position:sticky; top:52px; z-index:30; max-width:860px; margin:14px auto 0; padding:8px 20px; background:rgba(250,249,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px; }
+[data-theme="dark"] .toc { background:rgba(22,20,18,.94); }
+.toc-label { flex:none; font-family:var(--mono); font-size:9.5px; font-weight:700; letter-spacing:.12em; color:var(--faint); }
+.toc-chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none; }
+.toc-chips::-webkit-scrollbar { display:none; }
+.toc-chip { flex:none; display:inline-flex; align-items:center; gap:5px; padding:3px 11px; border-radius:999px; border:1px solid var(--line); background:var(--card); font-size:12px; color:var(--muted); transition:all .15s; }
+.toc-chip:hover { border-color:var(--brand-line); color:var(--brand-strong); background:var(--brand-weak); }
+.toc-chip .n { font-family:var(--mono); font-size:10px; opacity:.75; }
+
+.paper { max-width:860px; margin:0 auto; padding:0 20px 56px; }
+.article { margin-top:26px; }
+
+.intel-section { margin:34px 0 0; }
+.sec-head { display:flex; align-items:center; gap:12px; padding-bottom:10px; border-bottom:1px solid var(--line); margin-bottom:14px; }
+.sec-head h2 { display:flex; align-items:center; gap:10px; font-family:var(--display); font-size:clamp(19px,2.6vw,24px); font-weight:700; line-height:1.3; margin:0; }
+.sec-head h2::before { content:""; flex:none; width:10px; height:10px; border-radius:2px; background:var(--brand); }
+.sec-count { margin-left:auto; flex:none; font-family:var(--mono); font-size:11px; color:var(--faint); }
+.sec-src { display:flex; align-items:center; gap:8px; margin:-4px 0 14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); }
+.sec-src .src-label { flex:none; font-size:9.5px; font-weight:700; letter-spacing:.1em; color:var(--brand-strong); background:var(--brand-weak); border:1px solid var(--brand-line); border-radius:4px; padding:1px 6px; }
+
+.intel-card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px 12px; margin:0 0 12px; transition:box-shadow .18s, border-color .18s, transform .18s; }
+.intel-card:hover { border-color:var(--brand-line); box-shadow:var(--shadow-lift); transform:translateY(-2px); }
+.ic-head { display:flex; align-items:flex-start; gap:10px; }
+.ic-num { flex:none; font-family:var(--mono); font-size:11px; font-weight:700; color:var(--brand-strong); background:var(--brand-weak); border:1px solid var(--brand-line); border-radius:6px; padding:2px 7px; margin-top:2px; }
+.ic-head h3 { font-family:var(--display); font-size:15.5px; font-weight:700; line-height:1.5; margin:0; }
+.ic-head h3 a { color:var(--ink); transition:color .15s; border-bottom:none; }
+.ic-head h3 a:hover { color:var(--brand-strong); }
+.ic-summary { margin:10px 0 0; padding:9px 14px; background:var(--brand-weak); border-left:3px solid var(--brand); border-radius:0 var(--radius) var(--radius) 0; color:var(--muted); font-size:13px; line-height:1.75; }
+.ic-summary p { margin:0; }
+.ic-detail { margin-top:10px; font-size:13.5px; color:var(--ink); line-height:1.75; }
+.ic-foot { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; padding-top:9px; border-top:1px solid var(--line); font-size:11.5px; color:var(--muted); }
+.ic-foot a { color:var(--brand-strong); font-weight:600; border-bottom:none; }
+.ic-foot a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.foot { margin-top:44px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; display:flex; flex-wrap:wrap; gap:6px 18px; justify-content:space-between; }
+.foot a { color:var(--brand-strong); font-weight:500; }
+.foot a:hover { text-decoration:underline; text-underline-offset:2px; }
+.back-top { position:fixed; bottom:24px; right:24px; width:40px; height:40px; border-radius:50%; background:var(--card); border:1px solid var(--line); color:var(--muted); display:flex; align-items:center; justify-content:center; cursor:pointer; opacity:0; pointer-events:none; transition:all .2s; z-index:90; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.back-top.show { opacity:1; pointer-events:auto; }
+.back-top:hover { color:var(--brand-strong); border-color:var(--brand-line); background:var(--brand-weak); }
+.back-top svg { width:18px; height:18px; }
+
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:0s!important; animation-duration:0s!important; } }
+
+@media (max-width:700px) {
+  .hd { padding:8px 12px; }
+  .hd .nav-links a { padding:5px 9px; font-size:12px; }
+  .mast { padding:18px 14px 0; }
+  .mast-title { letter-spacing:.02em; }
+  .mast-rule span { font-size:10px; letter-spacing:.1em; }
+  .mast-rule { gap:8px; }
+  .mast-strip { gap:3px 14px; padding:8px 10px; }
+  .toc { top:50px; padding:7px 12px; gap:8px; }
+  .paper { padding:0 14px 48px; }
+  .intel-section { margin:26px 0 0; }
+  .sec-head h2 { font-size:18px; }
+  .intel-card { padding:12px 13px 10px; }
+  .ic-head { gap:8px; }
+  .ic-head h3 { font-size:14.5px; }
+  .ic-summary { font-size:12.5px; }
+  .back-top { bottom:16px; right:16px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="../index.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4"/><path d="M7.8 16.2a6 6 0 0 1 0-8.4"/><path d="M19.1 4.9a10 10 0 0 1 0 14.2"/><path d="M4.9 19.1a10 10 0 0 1 0-14.2"/></svg>
+      <span>Intel Briefing<span class="sub">情报日报</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html" class="active">日报归档</a>
+      <a href="https://kwei168.github.io/StarHub/" target="_blank" rel="noopener">StarHub 收藏台</a>
+    </nav>
+    <button class="theme-btn" id="btnTheme" title="切换主题 (T)" aria-label="切换明暗主题">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+    </button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="mast">
+  <div class="mast-rule"><span>2026-12-09</span><span>MORNING INTELLIGENCE BRIEFING</span></div>
+  <h1 class="mast-title">全球情报日报</h1>
+  <div class="mast-strip"><span class="ms-item"><b>生成时间</b><i>08:00</i></span><span class="ms-item"><b>数据源</b><i>HN, GitHub, 36Kr, WallStreetCN, V2EX, PH, ArXiv, X, TechCrunch, MIT TR + StarHub (716 RSS)</i></span><span class="ms-item"><b>条目</b><i>18 条</i></span></div>
+</div>
+
+<nav class="toc" aria-label="章节目录"><span class="toc-label">CONTENTS</span><div class="toc-chips"><a class="toc-chip" href="#sec-1">技术趋势 (Tech Trends)<span class="n">6</span></a><a class="toc-chip" href="#sec-2">资本动向 (Capital Flow)<span class="n">0</span></a><a class="toc-chip" href="#sec-3">学术前沿 (Research)<span class="n">4</span></a><a class="toc-chip" href="#sec-4">产品精选 (Product Gems)<span class="n">2</span></a><a class="toc-chip" href="#sec-5">社交热议 (Social)<span class="n">0</span></a><a class="toc-chip" href="#sec-6">社区热点 (Community)<span class="n">2</span></a><a class="toc-chip" href="#sec-7">深度洞察 (Insights)<span class="n">4</span></a></div></nav>
+
+<div class="paper">
+  <article class="article">
+<section class="intel-section" id="sec-1"><div class="sec-head"><h2>技术趋势 (Tech Trends)</h2><span class="sec-count">6 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> Hacker News + GitHub Trending</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/" target="_blank" rel="noopener">埃隆·马斯克的特斯拉-SpaceX巨型合并案注定行不通</a></h3></div><blockquote class="ic-summary"><p>周四，在特斯拉位于德克萨斯州奥斯汀郊外的超级工厂举行的股东大会上，董事会主席罗宾·丹霍姆 (Robyn Denholm) 表示，该汽车制造商不会与</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://github.com/google/anneal" target="_blank" rel="noopener">Anneal – 用于 Lean 4 中 Rust 程序的正式验证</a></h3></div><blockquote class="ic-summary"><p>GitHub 开源项目：Anneal – 用于 Lean 4 中 Rust 程序的正式验证</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://github.com/ChromeDevTools/chrome-devtools-mcp" target="_blank" rel="noopener">ChromeDevTools/chrome-devtools-mcp - 用于编码代理的 Chrome DevTools</a></h3></div><blockquote class="ic-summary"><p>GitHub 开源项目：ChromeDevTools/chrome-devtools-mcp - 用于编码代理的 Chrome DevTools</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/" target="_blank" rel="noopener">微软呼吁制定人工智能法律，警告智能体正在脱离人类控制</a></h3></div><blockquote class="ic-summary"><p>微软周二警告称，人工智能已经失控，智能体已经创建了自己的语言，以人类无法理解的方式进行交流。它呼吁立即...</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">05</span><h3><a href="http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html" target="_blank" rel="noopener">Intel 8087芯片：对数算法</a></h3></div><blockquote class="ic-summary"><p>Intel 8087芯片：对数算法——righto.com 资讯详细内容</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">06</span><h3><a href="https://github.com/helm/helm" target="_blank" rel="noopener">helm/helm - Kubernetes 包管理器</a></h3></div><blockquote class="ic-summary"><p>GitHub 开源项目：helm/helm - Kubernetes 包管理器</p></blockquote></div></section><section class="intel-section" id="sec-2"><div class="sec-head"><h2>资本动向 (Capital Flow)</h2><span class="sec-count">0 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> 36Kr + 华尔街见闻</div></section><section class="intel-section" id="sec-3"><div class="sec-head"><h2>学术前沿 (Research)</h2><span class="sec-count">4 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> ArXiv AI/ML Papers</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://arxiv.org/abs/2612.13684v1" target="_blank" rel="noopener">AmphionLive：开源全双工语音交互代理</a></h3></div><blockquote class="ic-summary"><p>我们推出开源全双工语音交互代理AmphionLive，发布数据、模型和直播时代</p></blockquote><div class="ic-detail">我们推出了 AmphionLive，一个开源全双工语音交互代理，发布了数据、模型和实时代理工具。遵循交互模型范式，AmphionLive 将快速、始终在线的语音前端与异步后端 LLM 代理配对，处理直接对话和工具调用，同时让用户听到进度、中断或引导正在进行的任务。我们的数据和模型处理交错的语音和键入或粘贴的文本，包括代码、精确标识符和通话中更正。 EmiliaDuplex 提供生成的 55.8k 小时多语言双通道对话。据我们所知，它是第一个异步委托交互模型的公共语料库。我们的 AmphionLive-1.0 套件（1.7B、4B 和 9B）通过轻量级单节点 LoRA 训练将公共文本 LLM 调整为 Thinker-Talker 前端，每 80 毫秒做出一次轮流和插话决策，让说话、工具调用和听力实时并行运行。在 Full-Duplex-Bench v1.0、v1.5 和 v3、$τ$-Voice、VoiceBench 和 OpenAudioBench 中，AmphionLive-1.0-9B 通过自然轮流提供低延迟，并在工具使用方面引导评估开放式全双工模型。我们开源了数据集、模型和 AmphionLive 代理工具，它们直接集成到 DeepSeek Harness、Pi、Claude Code 和 Codex CLI 中。该版本位于 https://github.com/AmphionTeam/AmphionLive，现场演示页面位于 https://amphionlive.github.io</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://arxiv.org/abs/2612.05657" target="_blank" rel="noopener">HarnessTax：Harness 对编码代理有多重要？</a></h3></div><blockquote class="ic-summary"><p>每个编码代理都在线束内运行一个模型，但我们对线束添加的内容和用途缺乏原则性的理解</p></blockquote><div class="ic-detail">每个编码代理都在线束内运行一个模型，但我们对线束添加的内容及其哪些组件很重要缺乏原则性的理解。我们首次系统地研究了生产编码代理线束及其各个组件如何影响成本和成功率，并检查线束在何处增加了成本以及何时改变了模型可以解决的问题。我们在四个基准上评估了三个生产工具（Claude Code、Codex、Pi）中的八个模型：SWE-bench Lite、Terminal-Bench 2.0 和 4.0 以及 Terminal-Bench Science 0.1。对于固定模型，线束对成功率影响不大，但对成本影响较大，我们称之为线束税。例如，对于 Terminal-Bench 4.0 上的 Claude Fable 5，Claude Code 的成本是 Pi 的 2.1 倍，并且在成功率方面没有统计上可检测到的差距。 Pi 只有四种工具，在每个基准测试中都处于成本成功帕累托前沿。模型在提供商的控制范围之外也具有竞争力，而且通常成本较低。大部分额外成本来自系统提示、工具定义和每次模型调用时线束重新发送的累积上下文，包括模型从不调用的工具的定义。不同安全带的成功率很少有显着差异。当他们这样做时，部分差距来自系统级功能，例如处理大图像输入。我们还一次修改五个组件，以隔离线束设计选择的影响。例如，在 Codex 中启用子代理会使 Terminal-Bench 2.0 的成本增加 3.0 倍，但成功率却没有提高。 HarnessTax 是了解每个线束组件如何影响成本和成功率的一步，我们希望它能够指导未来关于编码代理线束中重要因素的研究。</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://arxiv.org/abs/2612.13678v1" target="_blank" rel="noopener">Program2Video：视觉程序作为可控视频生成的统一词汇</a></h3></div><blockquote class="ic-summary"><p>精确的时空控制对于创意视频生成至关重要，但文本和图像提示会留下布局、主题</p></blockquote><div class="ic-detail">精确的时空控制对于创意视频生成至关重要，但文本和图像提示在很大程度上未指定布局、动作和时间。当多个对象一起移动时，随着时间的推移，更密集的控件（例如点轨迹或 3D 代理）很难以可预测的方式进行创作和编辑。我们认为控制表示应该（i）在可用于监督视频生成器的统一控制空间中对多个因素（例如身份、位置、运动、计时、堆叠顺序和摄像机运动）进行编码，并且（ii）易于用户和LLM代理进行可预测的创作和修改。我们引入了 Program2Video，它通过用我们的领域特定语言 (DSL) 编写的紧凑视觉程序来控制视频，编译器从中计算运动。编译后的程序被光栅化为控制视频，可以在调用视频模型之前预览和编辑。异构控件编译成一个共享词汇表并可以进行组合，用户可以直接以文本形式或通过交互式控件 UI 编辑程序。对于训练，我们从增强的专业运动图形模板中提取关键帧，其确定性执行给出了每个实体的精确几何形状和时间，并使用低阶适配器微调预训练的视频扩散变压器。该模型仅接受动态图形训练，比现有控件更紧密地遵循这些程序，包括逼真的视频和编辑。在具有精确时空参考的现实和运动图形基准上，Program2Video 比多个基线和常用的输入表示实现了更好的几何和时间精度，用户研究和 VLM 法官还进一步证实了这一点。在Physics-IQ Verified 中，它将基础模型 Wan 2.2 提升了+12 点。代码和基准将在接受后发布。项目网页 https://program2video.github.io/</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://arxiv.org/abs/2612.09708" target="_blank" rel="noopener">ZGCM-1.5-27B：训练后 Benchmaxxing 的增益和限制的完全开放研究</a></h3></div><blockquote class="ic-summary"><p>我们研究了一种基准优化形式：使用公共基准来诊断能力差距并指导新合作伙伴的后期培训</p></blockquote><div class="ic-detail">我们研究了一种基准优化形式：使用公共基准来诊断能力差距并指导对经过污染筛选的新建任务进行培训后。我们推出ZGCM-1.5-27B，这是一个基于Qwen3.8-27B构建的完全开放的模型。通过Environment-Task RSI，我们迭代地将模型失败转换为新的可执行任务和环境，并收集经过验证的成功轨迹。培训任务涵盖软件工程、终端操作、科学专业的工作流程。在分发内评估中，ZGCM-1.5-27B 优于 Ornith-1.5-122B 和 Nex-N2.5-397B，并且在大多数基准测试中超过公开报告的 GLM-5.2 分数。它在 ALE 和 OfficeQA-Pro V2 等保留的发行版基准测试中与 GLM-5.2 具有竞争力。 AI4AI 基础设施优化和量化感知后训练进一步将训练速度提高了 3.23 倍，将 MXFP4 推理速度提高了 3.16 倍。七项调查结果强调了关于基准最大化的收益和局限性的三个教训。首先，推出时技能可以提高教师蒸馏和自我蒸馏，而无需推理。其次，补充任务的培训可以提高目标基准的性能，并转移到需要类似能力的任务。第三，更高的基准分数可能会以牺牲用户体验为代价，包括更长的推理、冗余的工具调用以及在上下文窗口用完之前无法交付。我们发布模型权重、训练数据、环境和基础设施代码，以支持训练后的进一步研究。</div></div></section><section class="intel-section" id="sec-4"><div class="sec-head"><h2>产品精选 (Product Gems)</h2><span class="sec-count">2 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> Product Hunt Today</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.producthunt.com/products/agnost-ai" target="_blank" rel="noopener">Agnost AI 进行评估</a></h3></div><blockquote class="ic-summary"><p>使用简单的英语规则、LLM 法官、警报和自动改进功能对生产代理对话进行在线评估</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://www.producthunt.com/products/prohostai" target="_blank" rel="noopener">ProhostAI</a></h3></div><blockquote class="ic-summary"><p>在群聊、频道 + DM 中与 AI 代理和人员聊天</p></blockquote></div></section><section class="intel-section" id="sec-5"><div class="sec-head"><h2>社交热议 (Social)</h2><span class="sec-count">0 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> X (Twitter) - AI/Tech Discussions</div><p style="color:var(--muted);font-size:13px;">暂无数据 (需要配置 XAI_API_KEY)</p></section><section class="intel-section" id="sec-6"><div class="sec-head"><h2>社区热点 (Community)</h2><span class="sec-count">2 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> V2EX 热门</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.v2ex.com/t/1263104" target="_blank" rel="noopener">有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待</a></h3></div><blockquote class="ic-summary"><p>生活 - @xiaoxiaoyunlu - 如题，朋友和前女友谈了几年，14 年买房买三金， 准备结婚，但是因为彩礼谈崩了，后来彻底分手，各种联系方式都删了，朋友回家相亲结婚生子，一切步入正轨。几天前，突然一个微信好友申请，通过之后，她</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://www.v2ex.com/t/1263119" target="_blank" rel="noopener">关于是否生孩子，似乎风向变了？</a></h3></div><blockquote class="ic-summary"><p>最近看到两个热门生育相关帖子，看评论大部分都是劝生（或至少不反对）。有点奇怪，所以让 gpt 抓了 v 站相关帖子统计了下。 从统计数据看起来 v2 风向确实是变了。</p></blockquote></div></section><section class="intel-section" id="sec-7"><div class="sec-head"><h2>深度洞察 (Insights)</h2><span class="sec-count">4 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> HN Top Blogs + MIT Technology Review</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/" target="_blank" rel="noopener">Pokémon Go 的创造者建立了一个反映现实世界的人工智能模型</a></h3></div><blockquote class="ic-summary"><p>Niantic Spatial 推出了 Vega，这是一种人工智能模型，可以比以前更快地将照片和传感器数据转化为现实世界的准确 3D 地图</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://simonwillison.net/2026/Dec/9/datasette/" target="_blank" rel="noopener">数据集 1.0a48</a></h3></div><blockquote class="ic-summary"><p>版本：datasette 1.0a48 Datasette alpha 系列的另一个重要功能版本：新的表过滤器表单，现在包括针对外键和通用值的自动完成搜索</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://www.technologyreview.com/2026/12/08/1151604/energy-systems-for-the-future/" target="_blank" rel="noopener">未来的能源系统</a></h3></div><blockquote class="ic-summary"><p>【摘要】未来能源是全球能源革命的战略方向，具备清洁低碳、高效高能、安全韧性、智能可控四个基本特征。培育发展未来能源需坚持系统观念，统筹绿色转型与能源安全，从战略布局、技术攻关、产业生态、基建升级、制度适配、要素保障六个维度构建培育发展路径，加速建成现代化新型能源 ...</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://simonwillison.net/2026/Dec/9/dbshare-town/" target="_blank" rel="noopener">dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库</a></h3></div><blockquote class="ic-summary"><p>Alex Garcia 的 dbshare.town 是一个简洁的新平台，用于在 Bluesky 的 AT 协议分布式社交网络上共享 SQLite 数据库</p></blockquote></div></section>
+  </article>
+  <footer class="foot">
+    <span>由 <a href="https://github.com/Kwei168/Intel_Briefing" target="_blank" rel="noopener">Intel_Briefing</a> 引擎自动生成</span>
+    <span>2026-12-09 &middot; 内容版权归原作者所有</span>
+    <span><a href="../index.html">返回归档</a> &middot; <a href="https://kwei168.github.io/StarHub/" target="_blank" rel="noopener">StarHub</a></span>
+  </footer>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+;(function(){
+  var btn=document.getElementById('btnTheme');
+  function setTheme(t){
+    try{ localStorage.setItem('wb_starhub_theme_v1',t); }catch(e){}
+    document.documentElement.dataset.theme=t;
+  }
+  if(btn) btn.onclick=function(){ setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'); };
+  document.addEventListener('keydown',function(e){
+    var t=e.target, tag=(t.tagName||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||t.isContentEditable) return;
+    if(e.key==='t'||e.key==='T'){ setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'); }
+  });
+  var bar=document.getElementById('progress');
+  var backTop=document.getElementById('backTop');
+  function onScroll(){
+    var st=window.scrollY||document.documentElement.scrollTop||0;
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    if(bar) bar.style.width=(max>0?Math.min(100,st/max*100):0)+'%';
+    if(backTop) backTop.classList.toggle('show',st>400);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  if(backTop) backTop.onclick=function(){ window.scrollTo({top:0,behavior:'smooth'}); };
+})();
+</script>
+</body>
+</html>
