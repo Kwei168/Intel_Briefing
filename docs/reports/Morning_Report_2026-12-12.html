@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2026-12-12 情报日报 - Intel Briefing</title>
+<script>try{var _t=localStorage.getItem('wb_starhub_theme_v1')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=_t;}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@700;900&family=Noto+Sans+SC:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#faf9f7; --card:#fffdf9; --card-2:#f3efe6; --card-3:#ebe6db;
+  --ink:#1c1917; --muted:#5f594c; --faint:#6e685e;
+  --line:#ddd6c9; --line-strong:#b9b0a2;
+  --brand:#2f5d8a; --brand-strong:#24496e; --brand-line:#b9cde0; --brand-weak:#e7eef4;
+  --display:"Noto Serif SC","Georgia","Times New Roman","Songti SC","SimSun","STSong",serif;
+  --body:"Noto Sans SC",-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  --mono:"IBM Plex Mono","SF Mono","Fira Code","Consolas",monospace;
+  --radius:8px;
+  --shadow:0 1px 2px rgba(28,25,23,.05);
+  --shadow-lift:0 10px 26px rgba(0,0,0,.10),0 2px 4px rgba(0,0,0,.06);
+}
+[data-theme="dark"] {
+  --bg:#161412; --card:#1d1a17; --card-2:#262019; --card-3:#2f2820;
+  --ink:#ece7df; --muted:#a59d90; --faint:#a8a090;
+  --line:#37312a; --line-strong:#4a4339;
+  --brand:#8fb3d9; --brand-strong:#b0cbe6; --brand-line:#3d5a78; --brand-weak:#22303f;
+  --shadow:0 1px 2px rgba(0,0,0,.4);
+  --shadow-lift:0 10px 26px rgba(0,0,0,.5),0 2px 4px rgba(0,0,0,.4);
+}
+*,*::before,*::after { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; scroll-padding-top:112px; }
+body { font-family:var(--body); background:var(--bg); color:var(--ink); line-height:1.55; font-size:14px; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+::selection { background:var(--brand-weak); color:var(--ink); }
+button:focus-visible, a:focus-visible { outline:2px solid var(--brand); outline-offset:2px; border-radius:var(--radius); }
+
+header { position:sticky; top:0; z-index:40; background:rgba(250,249,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+[data-theme="dark"] header { background:rgba(22,20,18,.94); }
+.hd { max-width:860px; margin:0 auto; padding:9px 20px; display:flex; align-items:center; gap:12px; }
+.hd .logo { display:flex; align-items:center; gap:8px; flex:none; font-family:var(--display); font-weight:900; font-size:16px; }
+.hd .logo .sub { font-size:11px; color:var(--muted); font-weight:400; margin-left:2px; font-family:var(--body); }
+.hd .logo svg { color:var(--brand); }
+.hd .nav-links { display:flex; align-items:center; gap:2px; flex:1; }
+.hd .nav-links a { display:inline-flex; align-items:center; gap:5px; white-space:nowrap; padding:5px 12px; border-radius:999px; font-size:12.5px; font-weight:500; border:1px solid transparent; transition:all .15s; }
+.hd .nav-links a:hover { background:var(--card); border-color:var(--line); }
+.hd .nav-links a.active { background:var(--brand-weak); border-color:var(--brand-line); color:var(--brand-strong); font-weight:600; }
+.theme-btn { width:30px; height:30px; border-radius:999px; background:var(--card); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; flex:none; transition:all .15s; }
+.theme-btn:hover { border-color:var(--brand-line); color:var(--brand-strong); }
+.theme-btn svg { width:14px; height:14px; }
+.icon-moon { display:none; }
+[data-theme="dark"] .icon-sun { display:none; }
+[data-theme="dark"] .icon-moon { display:block; }
+.progress { position:absolute; left:0; bottom:-1px; height:2px; background:var(--brand); width:0%; z-index:41; }
+
+.mast { max-width:860px; margin:0 auto; padding:26px 20px 0; text-align:center; }
+.mast-rule { display:flex; align-items:center; gap:14px; margin:0 0 6px; }
+.mast-rule::before,.mast-rule::after { content:""; flex:1; height:1px; background:var(--line-strong); }
+.mast-rule span { font-family:var(--mono); font-size:11px; letter-spacing:.14em; color:var(--muted); font-weight:500; white-space:nowrap; }
+.mast-title { font-family:var(--display); font-size:clamp(30px,6vw,44px); font-weight:900; letter-spacing:.05em; line-height:1.2; margin:4px 0 10px; }
+.mast-strip { display:flex; flex-wrap:wrap; gap:4px 22px; justify-content:center; align-items:baseline; margin-top:6px; padding:9px 14px; border-top:3px double var(--line-strong); border-bottom:1px solid var(--line-strong); }
+.ms-item { font-size:12px; color:var(--muted); }
+.ms-item b { font-weight:600; color:var(--faint); font-size:10.5px; letter-spacing:.08em; margin-right:6px; }
+.ms-item i { font-family:var(--mono); font-style:normal; color:var(--ink); font-size:11.5px; }
+
+.toc { position:sticky; top:52px; z-index:30; max-width:860px; margin:14px auto 0; padding:8px 20px; background:rgba(250,249,247,.94); backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px; }
+[data-theme="dark"] .toc { background:rgba(22,20,18,.94); }
+.toc-label { flex:none; font-family:var(--mono); font-size:9.5px; font-weight:700; letter-spacing:.12em; color:var(--faint); }
+.toc-chips { display:flex; gap:6px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none; }
+.toc-chips::-webkit-scrollbar { display:none; }
+.toc-chip { flex:none; display:inline-flex; align-items:center; gap:5px; padding:3px 11px; border-radius:999px; border:1px solid var(--line); background:var(--card); font-size:12px; color:var(--muted); transition:all .15s; }
+.toc-chip:hover { border-color:var(--brand-line); color:var(--brand-strong); background:var(--brand-weak); }
+.toc-chip .n { font-family:var(--mono); font-size:10px; opacity:.75; }
+
+.paper { max-width:860px; margin:0 auto; padding:0 20px 56px; }
+.article { margin-top:26px; }
+
+.intel-section { margin:34px 0 0; }
+.sec-head { display:flex; align-items:center; gap:12px; padding-bottom:10px; border-bottom:1px solid var(--line); margin-bottom:14px; }
+.sec-head h2 { display:flex; align-items:center; gap:10px; font-family:var(--display); font-size:clamp(19px,2.6vw,24px); font-weight:700; line-height:1.3; margin:0; }
+.sec-head h2::before { content:""; flex:none; width:10px; height:10px; border-radius:2px; background:var(--brand); }
+.sec-count { margin-left:auto; flex:none; font-family:var(--mono); font-size:11px; color:var(--faint); }
+.sec-src { display:flex; align-items:center; gap:8px; margin:-4px 0 14px; font-family:var(--mono); font-size:11.5px; color:var(--muted); }
+.sec-src .src-label { flex:none; font-size:9.5px; font-weight:700; letter-spacing:.1em; color:var(--brand-strong); background:var(--brand-weak); border:1px solid var(--brand-line); border-radius:4px; padding:1px 6px; }
+
+.intel-card { background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px 12px; margin:0 0 12px; transition:box-shadow .18s, border-color .18s, transform .18s; }
+.intel-card:hover { border-color:var(--brand-line); box-shadow:var(--shadow-lift); transform:translateY(-2px); }
+.ic-head { display:flex; align-items:flex-start; gap:10px; }
+.ic-num { flex:none; font-family:var(--mono); font-size:11px; font-weight:700; color:var(--brand-strong); background:var(--brand-weak); border:1px solid var(--brand-line); border-radius:6px; padding:2px 7px; margin-top:2px; }
+.ic-head h3 { font-family:var(--display); font-size:15.5px; font-weight:700; line-height:1.5; margin:0; }
+.ic-head h3 a { color:var(--ink); transition:color .15s; border-bottom:none; }
+.ic-head h3 a:hover { color:var(--brand-strong); }
+.ic-summary { margin:10px 0 0; padding:9px 14px; background:var(--brand-weak); border-left:3px solid var(--brand); border-radius:0 var(--radius) var(--radius) 0; color:var(--muted); font-size:13px; line-height:1.75; }
+.ic-summary p { margin:0; }
+.ic-detail { margin-top:10px; font-size:13.5px; color:var(--ink); line-height:1.75; }
+.ic-foot { display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:10px; padding-top:9px; border-top:1px solid var(--line); font-size:11.5px; color:var(--muted); }
+.ic-foot a { color:var(--brand-strong); font-weight:600; border-bottom:none; }
+.ic-foot a:hover { text-decoration:underline; text-underline-offset:2px; }
+
+.foot { margin-top:44px; padding-top:14px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; display:flex; flex-wrap:wrap; gap:6px 18px; justify-content:space-between; }
+.foot a { color:var(--brand-strong); font-weight:500; }
+.foot a:hover { text-decoration:underline; text-underline-offset:2px; }
+.back-top { position:fixed; bottom:24px; right:24px; width:40px; height:40px; border-radius:50%; background:var(--card); border:1px solid var(--line); color:var(--muted); display:flex; align-items:center; justify-content:center; cursor:pointer; opacity:0; pointer-events:none; transition:all .2s; z-index:90; box-shadow:0 2px 8px rgba(0,0,0,.08); }
+.back-top.show { opacity:1; pointer-events:auto; }
+.back-top:hover { color:var(--brand-strong); border-color:var(--brand-line); background:var(--brand-weak); }
+.back-top svg { width:18px; height:18px; }
+
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:0s!important; animation-duration:0s!important; } }
+
+@media (max-width:700px) {
+  .hd { padding:8px 12px; }
+  .hd .nav-links a { padding:5px 9px; font-size:12px; }
+  .mast { padding:18px 14px 0; }
+  .mast-title { letter-spacing:.02em; }
+  .mast-rule span { font-size:10px; letter-spacing:.1em; }
+  .mast-rule { gap:8px; }
+  .mast-strip { gap:3px 14px; padding:8px 10px; }
+  .toc { top:50px; padding:7px 12px; gap:8px; }
+  .paper { padding:0 14px 48px; }
+  .intel-section { margin:26px 0 0; }
+  .sec-head h2 { font-size:18px; }
+  .intel-card { padding:12px 13px 10px; }
+  .ic-head { gap:8px; }
+  .ic-head h3 { font-size:14.5px; }
+  .ic-summary { font-size:12.5px; }
+  .back-top { bottom:16px; right:16px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="hd">
+    <a class="logo" href="../index.html">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="2.2"/><path d="M16.2 7.8a6 6 0 0 1 0 8.4"/><path d="M7.8 16.2a6 6 0 0 1 0-8.4"/><path d="M19.1 4.9a10 10 0 0 1 0 14.2"/><path d="M4.9 19.1a10 10 0 0 1 0-14.2"/></svg>
+      <span>Intel Briefing<span class="sub">情报日报</span></span>
+    </a>
+    <nav class="nav-links">
+      <a href="../index.html" class="active">日报归档</a>
+      <a href="https://kwei168.github.io/StarHub/" target="_blank" rel="noopener">StarHub 收藏台</a>
+    </nav>
+    <button class="theme-btn" id="btnTheme" title="切换主题 (T)" aria-label="切换明暗主题">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z"/></svg>
+    </button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<div class="mast">
+  <div class="mast-rule"><span>2026-12-12</span><span>MORNING INTELLIGENCE BRIEFING</span></div>
+  <h1 class="mast-title">全球情报日报</h1>
+  <div class="mast-strip"><span class="ms-item"><b>生成时间</b><i>12:30</i></span><span class="ms-item"><b>数据源</b><i>HN, GitHub, 36Kr, WallStreetCN, V2EX, PH, ArXiv, X, TechCrunch, MIT TR + StarHub (716 RSS)</i></span><span class="ms-item"><b>条目</b><i>18 条</i></span></div>
+</div>
+
+<nav class="toc" aria-label="章节目录"><span class="toc-label">CONTENTS</span><div class="toc-chips"><a class="toc-chip" href="#sec-1">技术趋势 (Tech Trends)<span class="n">6</span></a><a class="toc-chip" href="#sec-2">资本动向 (Capital Flow)<span class="n">0</span></a><a class="toc-chip" href="#sec-3">学术前沿 (Research)<span class="n">4</span></a><a class="toc-chip" href="#sec-4">产品精选 (Product Gems)<span class="n">2</span></a><a class="toc-chip" href="#sec-5">社交热议 (Social)<span class="n">0</span></a><a class="toc-chip" href="#sec-6">社区热点 (Community)<span class="n">2</span></a><a class="toc-chip" href="#sec-7">深度洞察 (Insights)<span class="n">4</span></a></div></nav>
+
+<div class="paper">
+  <article class="article">
+<section class="intel-section" id="sec-1"><div class="sec-head"><h2>技术趋势 (Tech Trends)</h2><span class="sec-count">6 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> Hacker News + GitHub Trending</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/" target="_blank" rel="noopener">Zoox联合创始人的最新项目是变形送货机器人</a></h3></div><blockquote class="ic-summary"><p>由蒂姆·肯特利-克莱 (Tim Kentley-Klay) 联合创立的 Hyprlabs 公司表示，它致力于建立一种为客户免除送货费用的商业模式。</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://www.danshapiro.com/blog/2026/12/search-smuggling/" target="_blank" rel="noopener">搜索走私：人工智能通过研究来证明其观点</a></h3></div><blockquote class="ic-summary"><p>文章浏览阅读206次，点赞9次，收藏3次。 本文提出&amp;quot;宣称异化&amp;quot;概念，指缺乏充分验证的命题借助身份、制度、共识或算法获得超越证据的可信度，并构建&amp;quot;认知走私&amp;quot;模型描述其绕过正常检验进入知识流通的机制。</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://github.com/mksglu/context-mode" target="_blank" rel="noopener">mksglu/context-mode - 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。</a></h3></div><blockquote class="ic-summary"><p>GitHub 开源项目：mksglu/context-mode - 免费的本地插件，可将工具输出保留在编码代理的上下文窗口之外。沙箱和 SQLite FTS5 搜索，上下文字节数减少 99%。可与 Claude Code、Codex、Pi、OMP、OpenCode、Gemini CLI、Copilot CLI 和另外 4 个代理配合使用。零遥测。</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/" target="_blank" rel="noopener">SpaceX 正在其数据中心周围建造一堵 64 英尺高的墙。会停止投诉吗？</a></h3></div><blockquote class="ic-summary"><p>IT时代网12月11日消息，SpaceX旗下AI部门SpaceXSI计划在美国密西西比州南黑文市，为Colossus数据中心供电的发电厂周围建造一道高约19.5米的隔音墙，缓解 ...</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">05</span><h3><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">GPT-6.3 阿斯特拉</a></h3></div><blockquote class="ic-summary"><p>输入令牌超过 272,000 个时，长上下文速率适用于整个请求。标准输入成本为 16 美元，缓存输入成本为 0.80 美元，输出成本为每百万代币 60 美元。 30 英里的缓存写入成本为 20 美元</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">06</span><h3><a href="https://github.com/zed-industries/gpui" target="_blank" rel="noopener">zed-industries/gpui - 用于 Rust 的 GPU 加速的开源 UI 框架，结合了立即模式和保留模式。</a></h3></div><blockquote class="ic-summary"><p>GitHub 开源项目：zed-industries/gpui - 用于 Rust 的 GPU 加速的开源 UI 框架，结合了立即模式和保留模式。</p></blockquote></div></section><section class="intel-section" id="sec-2"><div class="sec-head"><h2>资本动向 (Capital Flow)</h2><span class="sec-count">0 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> 36Kr + 华尔街见闻</div></section><section class="intel-section" id="sec-3"><div class="sec-head"><h2>学术前沿 (Research)</h2><span class="sec-count">4 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> ArXiv AI/ML Papers</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://arxiv.org/abs/2612.17181" target="_blank" rel="noopener">3D 编码：基础、表示、方法、基准和应用</a></h3></div><blockquote class="ic-summary"><p>现代 3D 生成模型可生成逼真的网格、辐射场和高斯图，但这些输出缺乏解释</p></blockquote><div class="ic-detail">现代 3D 生成模型可生成逼真的网格、辐射场和高斯图，但这些输出缺乏用于编辑、模拟和制造的明确结构。相反，3D 编码将空间和动态内容表示为可执行程序，托管软件转变为几何形状、外观和行为。该领域发展迅速，但仍然分散在各个社区，没有共同的制定或评估标准。本文将 3D 编码置于统一的表述和分类之下，涵盖草图、参数化 CAD、程序几何、着色器、铰接物理、交互式场景、动画脚本和世界状态转换。对于生成、重建、编辑和库学习，我们将代码预训练、监督微调、执行引导的强化学习以及可微分或符号搜索与多轮编码代理和代码世界模型联系起来。我们对 50 个数据集和 71 个基准进行了分类，确定了导致报告分数难以比较的四个因素（执行过滤、额外目标线索、共享程序模板和几何标准化），并提出了一个反事实协议来测试生成的程序在编辑后是否保持其设计意图。最后，我们分析了工程、BIM、机器人和自动驾驶、Web 3D 和游戏以及视觉媒体中的应用，并讨论了前沿模型、快速和深思熟虑的推理、数据缩放、评估以及与本机 3D 生成、视频世界模型和具体人工智能的链接中的开放问题。</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://arxiv.org/abs/2612.17347v1" target="_blank" rel="noopener">MI-MMSearch：多模式代理搜索的多图像视觉中心基准</a></h3></div><blockquote class="ic-summary"><p>多模态大语言模型 (MLLM) 现在能够利用外部搜索工具进行可视化问答</p></blockquote><div class="ic-detail">多模态大语言模型 (MLLM) 现在能够利用外部搜索工具进行可视化问答。然而，现有的多模态深度研究系统仍然表现出浅层多模态推理。当前的基准通常依赖于单个图像，之后检索和推理主要在文本域中进行。同样，大多数数据生成管道仍然以文本为中心，主要使用图像作为检索线索，而不是推理的组成部分。这种设置无法应对诸如跨图像证据聚合、视觉消歧以及分布式视觉上下文推理等挑战。为了量化这些限制，我们引入了 MI-MMSearch，这是一个涵盖 1 个图像、2 个图像和 3 个图像设置的 339 个问题的基准。我们的任务需要对分布在多个图像和外部知识源中的互连视觉和文本证据进行联合推理，从而防止依赖单图像或纯文本快捷方式。在我们的基准上对最先进的多模态搜索代理的评估表明，随着图像基数的增加，性能显着下降，暴露了跨图像基础、规划和多模态工具使用方面的失败。这些发现强调了未来基于 MLLM 的研究代理需要更深入地整合视觉证据。</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://arxiv.org/abs/2612.14777" target="_blank" rel="noopener">对象锚点：缩放以实例为中心的生成视频渲染</a></h3></div><blockquote class="ic-summary"><p>生成渲染将粗糙的 3D 渲染转换为逼真的视频，结合精确的空间和动作</p></blockquote><div class="ic-detail">生成渲染将粗糙的 3D 渲染转换为逼真的视频，将 3D 图形的精确空间和运动控制与视频生成模型的真实性相结合。然而，几何条件控制对象出现的位置，但没有明确地建立跨视图和时间的对应关系，导致在运动和场景重访下对象外观不一致。我们认为每个对象都应该有一个持久的空间锚点，为关联其观察结果提供共享参考。基于这种见解，我们引入了对象锚点，这是一种以实例为中心的生成渲染框架。 InstRoPE 的核心是通过实例标识和 6-DoF 相机到锚点变换来扩展传统的旋转位置嵌入。通过在世界坐标中为每个对象定义固定锚点，InstRoPE 能够关注以一致的以对象为中心的参考坐标中的观察结果的推理。为了支持生成渲染的训练和评估，我们构建了 HyperScene，这是一个由真实艺术家建模的室内场景的数据集，具有完整的实例级网格和注释。它包括短（5--15 秒）和长（1--2 分钟）渲染视频，具有静态和动态对象，以及物理模拟对象运动。我们在 MiniMax-H3 和 Wan2.1-I2V-14B 上验证了我们的设计。对象锚点在 PROWBench 上的开源模型中实现了最先进的对象一致性和相机跟踪。项目页面：https://genuxtech.com/research/object-anchor/</div></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://arxiv.org/abs/2612.17336v1" target="_blank" rel="noopener">使用点轨迹进行代理视频运动编辑</a></h3></div><blockquote class="ic-summary"><p>许多视频编辑改变的是发生的事情而不是事情的外观：传球应该到达另一名球员，或者球应该</p></blockquote><div class="ic-detail">许多视频编辑改变的是发生的事情，而不是事情的外观：传球应该到达另一名球员，或者球应该撞倒所有十个球瓶。此类动作编辑必须改变动作及其引起的事件，同时保持视频的其余部分完好无损。然而，现有的基于指令的编辑器和视频生成模型难以完成这些任务。我们提出了一个用于文本驱动的视频运动编辑的代理框架。首先，编码代理使用视觉工具将源视频的运动测量为点轨迹，并编写代码将这些源轨迹转换为提示的目标轨迹。然后，我们使用轨道条件视频到视频模型来生成编辑后的视频。目标轨迹指定每个跟踪点移动的位置，因此模型会遵循编辑而不是从文本推断。未更改的轨道保留了场景的其余部分。最后，代理的新会话会审查结果，如果用户批准，则会修改曲目。对动作、交互和物理事件进行编辑的实验表明，与开放视频编辑器和商业视频生成模型相比，我们的方法提高了编辑准确性和保存性。项目页面：https://agentic-video-motion-editing.github.io/</div></div></section><section class="intel-section" id="sec-4"><div class="sec-head"><h2>产品精选 (Product Gems)</h2><span class="sec-count">2 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> Product Hunt Today</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.producthunt.com/products/screenfit" target="_blank" rel="noopener">屏幕适配</a></h3></div><blockquote class="ic-summary"><p>Product Hunt 每天都会精选最好的新产品。发现每个人都在谈论的最新移动应用程序、网站和技术产品。</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://www.producthunt.com/products/roma-2" target="_blank" rel="noopener">罗马人</a></h3></div><blockquote class="ic-summary"><p>从 罗马 城市国家 到 罗马帝国：公元前6世纪末，罗马放逐了 伊达拉里亚人，建立了共和政体，以后，逐渐征服了近邻地区。罗马城市国家站在其他自治国家之上，作为 城市联盟 的盟主进行统治的传统，到罗马的统治扩大到 地中海 全部区域的历史，罗马市不但是罗马帝国的首都，而且是罗马城市 ...</p></blockquote></div></section><section class="intel-section" id="sec-5"><div class="sec-head"><h2>社交热议 (Social)</h2><span class="sec-count">0 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> X (Twitter) - AI/Tech Discussions</div><p style="color:var(--muted);font-size:13px;">暂无数据 (需要配置 XAI_API_KEY)</p></section><section class="intel-section" id="sec-6"><div class="sec-head"><h2>社区热点 (Community)</h2><span class="sec-count">2 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> V2EX 热门</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.v2ex.com/t/1264015" target="_blank" rel="noopener">我也做了一个爆火的网站</a></h3></div><blockquote class="ic-summary"><p>还有一个坑，我最初没觉会火，就把同时在线设置了 1000 的上限，怕 cloudflare 被刷（现在我加了很多防护），很多用户等待太久就离开了。 我直到今天中午才发现，增加了上限，对不起之前等待的用户。 这些用户也被我赶走了。</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://www.v2ex.com/t/1264100" target="_blank" rel="noopener">何去，何从</a></h3></div><blockquote class="ic-summary"><p>抗拒从严， 坦白从宽。 对于贪污者来说，何去何从，等待最后的抉择。 现在是关键时刻了，是冲上去战胜敌人，还是退下来保存自己，何去何从，你要早作决定。 何去何从，罢龟策之臧否；自开自落，任天地之荣枯。 唐· 李峤 《上雍州高长史书》 [1]</p></blockquote></div></section><section class="intel-section" id="sec-7"><div class="sec-head"><h2>深度洞察 (Insights)</h2><span class="sec-count">4 条</span></div><div class="sec-src"><span class="src-label">SOURCES</span> HN Top Blogs + MIT Technology Review</div><div class="intel-card"><div class="ic-head"><span class="ic-num">01</span><h3><a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/" target="_blank" rel="noopener">为什么昏暗的软件工厂是前进的方向</a></h3></div><blockquote class="ic-summary"><p>通常，这些零件并不能很好地组装在一起，而且它们从装配线上下来仍然需要工作</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">02</span><h3><a href="https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/" target="_blank" rel="noopener">向 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（Advent Day 11）</a></h3></div><blockquote class="ic-summary"><p>向 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（Advent Day 11） datasette-graphql 插件向 Datasette 添加 GraphQL 端点，以便您可以再次运行 GraphQL 查询</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">03</span><h3><a href="https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/" target="_blank" rel="noopener">下载：AI 的 IVF 赌博和 Nvidia 的反走私计划</a></h3></div><blockquote class="ic-summary"><p>这是今天的《下载》版本，这是我们的工作日时事通讯，每天提供技术世界中正在发生的事情</p></blockquote></div><div class="intel-card"><div class="ic-head"><span class="ic-num">04</span><h3><a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/" target="_blank" rel="noopener">GPT-6.3 阿斯特拉</a></h3></div><blockquote class="ic-summary"><p>GPT-6.3 Astra 大概是 OpenAI 2026 年最后一款旗舰机型</p></blockquote></div></section>
+  </article>
+  <footer class="foot">
+    <span>由 <a href="https://github.com/Kwei168/Intel_Briefing" target="_blank" rel="noopener">Intel_Briefing</a> 引擎自动生成</span>
+    <span>2026-12-12 &middot; 内容版权归原作者所有</span>
+    <span><a href="../index.html">返回归档</a> &middot; <a href="https://kwei168.github.io/StarHub/" target="_blank" rel="noopener">StarHub</a></span>
+  </footer>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script>
+;(function(){
+  var btn=document.getElementById('btnTheme');
+  function setTheme(t){
+    try{ localStorage.setItem('wb_starhub_theme_v1',t); }catch(e){}
+    document.documentElement.dataset.theme=t;
+  }
+  if(btn) btn.onclick=function(){ setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'); };
+  document.addEventListener('keydown',function(e){
+    var t=e.target, tag=(t.tagName||'').toLowerCase();
+    if(tag==='input'||tag==='textarea'||t.isContentEditable) return;
+    if(e.key==='t'||e.key==='T'){ setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'); }
+  });
+  var bar=document.getElementById('progress');
+  var backTop=document.getElementById('backTop');
+  function onScroll(){
+    var st=window.scrollY||document.documentElement.scrollTop||0;
+    var max=document.documentElement.scrollHeight-window.innerHeight;
+    if(bar) bar.style.width=(max>0?Math.min(100,st/max*100):0)+'%';
+    if(backTop) backTop.classList.toggle('show',st>400);
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  if(backTop) backTop.onclick=function(){ window.scrollTo({top:0,behavior:'smooth'}); };
+})();
+</script>
+</body>
+</html>
